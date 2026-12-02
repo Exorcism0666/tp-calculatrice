@@ -7,6 +7,7 @@ int menu() {
   std::cout << "\n=== Calculatrice ===\n";
   std::cout << "1. Addition\n";
   std::cout << "2. Soustraction\n";
+  std::cout << "4. Division\n";
   std::cout << "3. multiplication\n";
   // [menu]
   std::cout << "0. Quitter\n";
