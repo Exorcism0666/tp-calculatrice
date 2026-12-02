@@ -1,3 +1,4 @@
+#include "addition.h"
 #include "menu.h"
 #include <iostream>
 // [includes]
@@ -14,6 +15,9 @@ int main() {
     if (!(std::cin >> a >> b))
       break;
     switch (choix) {
+    case 1:
+      std::cout << "Résultat : " << addition(a, b) << '\n';
+      break;
     // [operations]
     default:
       std::cout << "Opération pas encore disponible\n";
