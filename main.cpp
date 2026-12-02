@@ -25,7 +25,10 @@ int main() {
       std::cout << "Résultat : " << soustraction(a, b) << '\n';
       break;
     case 4:
-      std::cout << "Résultat : " << division(a, b) << '\n';
+      if (b == 0)
+        std::cout << "Erreur : division par zéro\n";
+      else
+        std::cout << "Résultat : " << division(a, b) << '\n';
       break;
     case 3:
       std::cout << "Résultat : " << multiplication(a, b) << "\n";
