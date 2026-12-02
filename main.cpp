@@ -1,6 +1,7 @@
 #include "addition.h"
 #include "division.h"
 #include "menu.h"
+#include "multiplication.h"
 #include "soustraction.h"
 #include <iostream>
 // [includes]
@@ -25,6 +26,9 @@ int main() {
       break;
     case 4:
       std::cout << "Résultat : " << division(a, b) << '\n';
+      break;
+    case 3:
+      std::cout << "Résultat : " << multiplication(a, b) << "\n";
       break;
     // [operations]
     default:
